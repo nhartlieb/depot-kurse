@@ -310,11 +310,11 @@
    "venue": "Baader Trading"
   },
   "ETH": {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "isin": "ETH",
    "prev": 1518.51,
-   "prevDate": "2026-11-27",
-   "price": 1504.72,
+   "prevDate": "2026-11-28",
+   "price": 1505.61,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
@@ -328,5 +328,5 @@
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-11-28T16:41:38+01:00"
+ "updatedAt": "2026-11-29T00:46:20+01:00"
 }
