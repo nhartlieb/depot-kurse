@@ -48,8 +48,8 @@
    ],
    [
     "Baader Trading",
-    837.4265,
-    "2026-12-05T14:39:02.039+00:00",
+    876.874,
+    "2026-12-05T17:35:09.141+00:00",
     844.4165,
     "2026-12-04T21:59:59.746+00:00"
    ],
@@ -287,7 +287,7 @@
    "isin": "DE000A2N8127",
    "prev": 844.4165,
    "prevDate": "2026-12-04",
-   "price": 837.4265,
+   "price": 876.874,
    "source": "onvista",
    "venue": "Baader Trading"
   },
@@ -305,16 +305,16 @@
    "isin": "US03703U1079",
    "prev": 115.37,
    "prevDate": "2026-12-04",
-   "price": 116.02,
+   "price": 117.92,
    "source": "onvista",
    "venue": "Baader Trading"
   },
   "ETH": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "isin": "ETH",
-   "prev": 1307.93,
-   "prevDate": "2026-12-04",
-   "price": 1198.975,
+   "prev": 1231.21,
+   "prevDate": "2026-12-05",
+   "price": 1238.665,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
@@ -328,5 +328,5 @@
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-12-05T16:47:23+01:00"
+ "updatedAt": "2026-12-06T01:16:19+01:00"
 }
