@@ -301,20 +301,20 @@
    "venue": "XETRA"
   },
   "A42SXH": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "isin": "US03703U1079",
-   "prev": 112.65,
-   "prevDate": "2026-12-11",
-   "price": 113.08,
+   "prev": 112.5,
+   "prevDate": "2026-12-12",
+   "price": 112.9,
    "source": "onvista",
-   "venue": "Baader Trading"
+   "venue": "Lang & Schwarz"
   },
   "ETH": {
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "isin": "ETH",
-   "prev": 1344.11,
-   "prevDate": "2026-12-11",
-   "price": 1364.585,
+   "prev": 1352.83,
+   "prevDate": "2026-12-12",
+   "price": 1367.53,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
@@ -328,5 +328,5 @@
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-12-12T23:29:23+01:00"
+ "updatedAt": "2026-12-13T22:56:45+01:00"
 }
