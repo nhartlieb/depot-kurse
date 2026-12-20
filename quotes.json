@@ -210,11 +210,11 @@
     "2026-12-18T21:59:43.089+00:00"
    ],
    [
-    "Lang & Schwarz",
-    144.0,
-    "2026-12-19T11:21:46.768+00:00",
-    145.38,
-    "2026-12-18T22:00:00.494+00:00"
+    "Düsseldorf",
+    140.0,
+    "2026-12-18T20:51:49.470+00:00",
+    130.14,
+    "2026-12-17T20:13:45.060+00:00"
    ]
   ],
   "onvista_snapshot_keys": [
@@ -301,20 +301,20 @@
    "venue": "XETRA"
   },
   "A42SXH": {
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "isin": "US03703U1079",
-   "prev": 145.43,
-   "prevDate": "2026-12-18",
-   "price": 147.58,
+   "prev": 144.0,
+   "prevDate": "2026-12-19",
+   "price": 140.9,
    "source": "onvista",
-   "venue": "Baader Trading"
+   "venue": "Lang & Schwarz"
   },
   "ETH": {
    "date": "2026-12-20",
    "isin": "ETH",
    "prev": 1465.82,
    "prevDate": "2026-12-19",
-   "price": 1457.36,
+   "price": 1446.55,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
@@ -328,5 +328,5 @@
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-12-20T13:38:03+01:00"
+ "updatedAt": "2026-12-20T19:36:35+01:00"
 }
