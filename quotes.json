@@ -113,10 +113,10 @@
   "onvista_markets_US03703U1079": [
    [
     "Nasdaq",
+    157.05,
+    "2026-12-24T18:00:00.415+00:00",
     152.91,
-    "2026-12-23T21:00:00.276+00:00",
-    137.85,
-    "2026-12-22T21:00:00.334+00:00"
+    "2026-12-23T21:00:00.276+00:00"
    ],
    [
     "Tradegate BSX",
@@ -233,6 +233,9 @@
  "errors": {
   "A2N812": [
    "justETF: kein gültiger Kurs ({'price': None, 'date': None, 'prev': None, 'prevDate': None, 'venue': 'justETF', 'source': 'justETF'})"
+  ],
+  "A42SXH": [
+   "onvista: ValueError: onvista: Währung USD"
   ]
  },
  "lastTradingDay": "2026-12-24",
@@ -303,18 +306,18 @@
   "A42SXH": {
    "date": "2026-12-23",
    "isin": "US03703U1079",
-   "prev": 129.6,
+   "prev": 129.72,
    "prevDate": "2026-12-22",
-   "price": 143.94,
-   "source": "onvista",
-   "venue": "Lang & Schwarz"
+   "price": 141.2,
+   "source": "Yahoo",
+   "venue": "Yahoo 1ANT.DE"
   },
   "ETH": {
    "date": "2026-12-24",
    "isin": "ETH",
    "prev": 1428.93,
    "prevDate": "2026-12-23",
-   "price": 1468.33,
+   "price": 1431.83,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
@@ -328,5 +331,5 @@
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-12-24T14:38:41+01:00"
+ "updatedAt": "2026-12-24T20:53:03+01:00"
 }
