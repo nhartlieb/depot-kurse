@@ -238,49 +238,49 @@
    "onvista: ValueError: onvista: Währung USD"
   ]
  },
- "lastTradingDay": "2026-12-24",
+ "lastTradingDay": "2026-12-25",
  "prices": {
   "A0F5UF": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "isin": "DE000A0F5UF5",
-   "prev": 251.98,
-   "prevDate": "2026-12-23",
+   "prev": 250.0,
+   "prevDate": "2026-12-24",
    "price": 250.0,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A111X9": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "isin": "IE00BKM4GZ66",
-   "prev": 44.15,
-   "prevDate": "2026-12-23",
+   "prev": 44.6,
+   "prevDate": "2026-12-24",
    "price": 44.6,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A1JJTD": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "isin": "IE00B3YLTY66",
-   "prev": 11.71,
-   "prevDate": "2026-12-23",
+   "prev": 11.68,
+   "prevDate": "2026-12-24",
    "price": 11.68,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A1JX52": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "isin": "IE00B3RBWM25",
-   "prev": 163.94,
-   "prevDate": "2026-12-23",
+   "prev": 162.51,
+   "prevDate": "2026-12-24",
    "price": 162.51,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A1XB5U": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "isin": "IE00BJ0KDQ92",
-   "prev": 143.54,
-   "prevDate": "2026-12-23",
+   "prev": 143.5,
+   "prevDate": "2026-12-24",
    "price": 143.5,
    "source": "justETF",
    "venue": "XETRA"
@@ -295,10 +295,10 @@
    "venue": "Baader Trading"
   },
   "A2TT3D": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "isin": "CH0445689208",
-   "prev": 8.23,
-   "prevDate": "2026-12-23",
+   "prev": 12.6,
+   "prevDate": "2026-12-24",
    "price": 12.6,
    "source": "justETF",
    "venue": "XETRA"
@@ -315,21 +315,21 @@
   "ETH": {
    "date": "2026-12-25",
    "isin": "ETH",
-   "prev": 1460.29,
+   "prev": 1457.99,
    "prevDate": "2026-12-24",
-   "price": 1456.82,
+   "price": 1482.43,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
   "EWG2LD": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "isin": "DE000EWG2LD7",
-   "prev": 110.31,
-   "prevDate": "2026-12-23",
+   "prev": 111.33,
+   "prevDate": "2026-12-24",
    "price": 111.33,
    "source": "justETF",
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-12-25T01:01:28+01:00"
+ "updatedAt": "2026-12-25T14:29:38+01:00"
 }
