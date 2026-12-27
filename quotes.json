@@ -313,11 +313,11 @@
    "venue": "Yahoo 1ANT.DE"
   },
   "ETH": {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "isin": "ETH",
-   "prev": 1484.39,
-   "prevDate": "2026-12-25",
-   "price": 1477.43,
+   "prev": 1474.78,
+   "prevDate": "2026-12-26",
+   "price": 1473.94,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
@@ -331,5 +331,5 @@
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-12-26T19:57:01+01:00"
+ "updatedAt": "2026-12-27T14:38:39+01:00"
 }
