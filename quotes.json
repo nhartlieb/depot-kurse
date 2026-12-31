@@ -61,18 +61,18 @@
     "2026-12-29T17:22:32.160+00:00"
    ],
    [
-    "Frankfurt",
-    881.666,
-    "2026-12-30T12:05:28.990+00:00",
-    876.569,
-    "2026-12-29T18:32:30.850+00:00"
-   ],
-   [
     "Quotrix",
     879.537,
     "2026-12-30T09:52:16.947+00:00",
     903.073,
     "2026-12-29T06:27:07.851+00:00"
+   ],
+   [
+    "Frankfurt",
+    881.666,
+    "2026-12-30T12:05:28.990+00:00",
+    876.569,
+    "2026-12-29T18:32:30.850+00:00"
    ],
    [
     "Lang & Schwarz",
@@ -113,8 +113,8 @@
   "onvista_markets_US03703U1079": [
    [
     "Nasdaq",
-    153.495,
-    "2026-12-30T20:23:24.869+00:00",
+    153.37,
+    "2026-12-30T21:00:00.176+00:00",
     150.34,
     "2026-12-29T21:00:00.463+00:00"
    ],
@@ -233,6 +233,9 @@
  "errors": {
   "A2N812": [
    "justETF: kein gültiger Kurs ({'price': None, 'date': None, 'prev': None, 'prevDate': None, 'venue': 'justETF', 'source': 'justETF'})"
+  ],
+  "A42SXH": [
+   "onvista: ValueError: onvista: Währung USD"
   ]
  },
  "lastTradingDay": "2026-12-30",
@@ -294,7 +297,7 @@
   "A2TT3D": {
    "date": "2026-12-30",
    "isin": "CH0445689208",
-   "prev": 8.42,
+   "prev": 8.43,
    "prevDate": "2026-12-29",
    "price": 12.55,
    "source": "justETF",
@@ -303,30 +306,30 @@
   "A42SXH": {
    "date": "2026-12-30",
    "isin": "US03703U1079",
-   "prev": 141.54,
+   "prev": 146.34,
    "prevDate": "2026-12-29",
-   "price": 145.0,
-   "source": "onvista",
-   "venue": "Societe Generale"
+   "price": 144.64,
+   "source": "Yahoo",
+   "venue": "Yahoo 1ANT.DE"
   },
   "ETH": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "isin": "ETH",
-   "prev": 1445.64,
-   "prevDate": "2026-12-29",
-   "price": 1471.48,
+   "prev": 1505.01,
+   "prevDate": "2026-12-30",
+   "price": 1545.13,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
   "EWG2LD": {
    "date": "2026-12-30",
    "isin": "DE000EWG2LD7",
-   "prev": 109.91,
+   "prev": 107.4,
    "prevDate": "2026-12-29",
    "price": 109.5,
    "source": "justETF",
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2026-12-30T21:38:28+01:00"
+ "updatedAt": "2026-12-31T02:35:17+01:00"
 }
