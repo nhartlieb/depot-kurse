@@ -317,7 +317,7 @@
    "isin": "ETH",
    "prev": 1517.38,
    "prevDate": "2026-12-31",
-   "price": 1526.88,
+   "price": 1495.05,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
@@ -331,5 +331,5 @@
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2027-01-01T15:48:22+01:00"
+ "updatedAt": "2027-01-01T22:38:56+01:00"
 }
