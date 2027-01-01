@@ -238,49 +238,49 @@
    "onvista: ValueError: onvista: Währung USD"
   ]
  },
- "lastTradingDay": "2026-12-31",
+ "lastTradingDay": "2027-01-01",
  "prices": {
   "A0F5UF": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "isin": "DE000A0F5UF5",
    "prev": 256.35,
-   "prevDate": "2026-12-30",
+   "prevDate": "2026-12-31",
    "price": 256.35,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A111X9": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "isin": "IE00BKM4GZ66",
    "prev": 44.9,
-   "prevDate": "2026-12-30",
+   "prevDate": "2026-12-31",
    "price": 44.9,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A1JJTD": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "isin": "IE00B3YLTY66",
    "prev": 11.93,
-   "prevDate": "2026-12-30",
+   "prevDate": "2026-12-31",
    "price": 11.93,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A1JX52": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "isin": "IE00B3RBWM25",
    "prev": 167.29,
-   "prevDate": "2026-12-30",
+   "prevDate": "2026-12-31",
    "price": 167.29,
    "source": "justETF",
    "venue": "XETRA"
   },
   "A1XB5U": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "isin": "IE00BJ0KDQ92",
    "prev": 146.31,
-   "prevDate": "2026-12-30",
+   "prevDate": "2026-12-31",
    "price": 146.31,
    "source": "justETF",
    "venue": "XETRA"
@@ -295,10 +295,10 @@
    "venue": "Stuttgart"
   },
   "A2TT3D": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "isin": "CH0445689208",
-   "prev": 8.61,
-   "prevDate": "2026-12-30",
+   "prev": 12.55,
+   "prevDate": "2026-12-31",
    "price": 12.55,
    "source": "justETF",
    "venue": "XETRA"
@@ -317,19 +317,19 @@
    "isin": "ETH",
    "prev": 1517.38,
    "prevDate": "2026-12-31",
-   "price": 1506.88,
+   "price": 1526.88,
    "source": "Coinbase",
    "venue": "Coinbase"
   },
   "EWG2LD": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "isin": "DE000EWG2LD7",
    "prev": 109.5,
-   "prevDate": "2026-12-30",
+   "prevDate": "2026-12-31",
    "price": 109.5,
    "source": "justETF",
    "venue": "STUTTGART"
   }
  },
- "updatedAt": "2027-01-01T02:50:33+01:00"
+ "updatedAt": "2027-01-01T15:48:22+01:00"
 }
